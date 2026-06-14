@@ -1,0 +1,14 @@
+streamlit>=1.30.0
+langchain>=0.1.0
+langchain-community>=0.0.10
+langchain-core>=0.1.0
+faiss-cpu>=1.7.4
+sentence-transformers>=2.2.2
+tiktoken
+pypdf>=4.0.0
+docx2txt
+python-dotenv>=1.0.0
+pydantic>=2.0
+langchain-text-splitters
+langchain-huggingface
+langchain-ollama
